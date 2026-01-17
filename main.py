@@ -19,3 +19,9 @@ for template in date_templates:
     break
   except ValueError:
     pass
+
+#Вывод результата
+if parse_date:
+    print(parse_date)
+else:
+    print("Ошибка: введённая дата не соответствует указанным форматам")
