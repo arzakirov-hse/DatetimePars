@@ -5,6 +5,7 @@
 
 The Moscow Times - Wednesday, October 2, 2002
 The Guardian - Friday, 11.10.13
+Daily News - Thursday, 18 August 1977
 '''
 
 from datetime import datetime
