@@ -11,3 +11,11 @@ date_templates = [
 ]
 parse_date = None # распознанная дата
 inpute_date = input('Введите дату в формате The Moscow Times или The Guardian: ')
+
+# Парсинг
+for template in date_templates:
+  try:
+    parse_date = datetime.strptime(inpute_date, template)
+    break
+  except ValueError:
+    pass
