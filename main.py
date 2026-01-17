@@ -12,7 +12,8 @@ from datetime import datetime
 # Шаблоны для парсинга даты
 date_templates = [
     "%A, %B %d, %Y",   # The Moscow Times
-    "%A, %d.%m.%y"     # The Guardian
+    "%A, %d.%m.%y",    # The Guardian
+    "%A, %d %B %Y"     # Daily News
 ]
 parse_date = None # распознанная дата
 inpute_date = input('Введите дату в формате The Moscow Times или The Guardian: ')
